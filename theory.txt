@@ -1,0 +1,41 @@
+
+dag {
+nonfitting_relation -> dissonance
+fitting_relation -> consonance
+unrelated_elements -> irrelevance
+dissonance -> dissonance_pressure
+dissonance_pressure -> dissonance_reduction
+dissonance_pressure -> avoidance_dissonance_increase
+dissonance_pressure -> behavior_change
+dissonance_pressure -> cognitive_change
+dissonance_pressure -> selective_exposure
+importance -> dissonance
+relative_attractiveness_unchosen -> dissonance
+cognitive_overlap -> dissonance
+dissonance -> attempt_raise_attractiveness_chosen
+dissonance -> attempt_lower_attractiveness_unchosen
+dissonance -> attempt_establish_overlap
+dissonance -> attempt_revoke_decision
+decision -> dissonance
+decision -> seeking_confirming_information
+decision -> decision_confidence
+decision -> attractiveness_discrepancy
+decision_confidence -> dissonance
+attractiveness_discrepancy -> dissonance
+dissonance -> difficulty_reversing_decision
+dissonance -> further_relevant_action
+punishment -> dissonance
+reward -> dissonance
+opinion_behaviour_discrepancy -> dissonance
+reward_behaviour_discrepancy -> dissonance
+punishment_behaviour_discrepancy -> dissonance
+forced_compliance -> dissonance
+private_opinion_change -> dissonance
+forced_compliance -> private_opinion_change
+dissonance -> compliant_behavior
+importance -> compliant_behavior
+reward -> compliant_behavior
+consonant_cognition -> dissonance
+dissonant_cognition -> dissonance
+involuntary_dissonant_exposure -> defensive_mechanisms
+}
