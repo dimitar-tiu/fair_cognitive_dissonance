@@ -4,6 +4,8 @@
 
 This is a FAIR theory, see Van Lissa et al., in preparation.
 
+This repository contains a FAIR-ification of the Cognitive Dissonance Theory as described by Leon Festinger in 1957.
+
 # Interoperability
 
 Explain what the theory can be reused for, and how.
