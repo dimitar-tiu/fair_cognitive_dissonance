@@ -29,3 +29,9 @@ Optionally, cite the canonical reference for the theory implemented in this repo
 ## Citing this work
 
 See this project's 'Zenodo' page for the preferred citation.
+You can find the Zenodo page [Here](https://handle.test.datacite.org/10.5072/zenodo.650395)
+The link does not seem to work right now... Maybe it's because it's linking to the sandbox?
+
+# Note
+Since this is a public repository, it seems that it is possible that someone stumbles across it by accident. If this is you, Hi :]
+This repository was created to supplement a student paper as part of Dr. Caspar van Lissa's excellent course on theory construction in the social sciences. 
