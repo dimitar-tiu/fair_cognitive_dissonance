@@ -1,0 +1,11 @@
+# This Simplified DAG describes a section of Cognitive Dissonance Theory concerning decision making
+
+dag {
+decision -> dissonance
+decision -> seeking_confirming_information
+decision -> decision_confidence
+decision -> attractiveness_discrepancy
+attractiveness_discrepancy -> dissonance
+seeking_confirming_information -> dissonance
+decision_confidence -> dissonance
+}
