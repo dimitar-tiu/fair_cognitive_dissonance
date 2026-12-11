@@ -29,7 +29,7 @@ Optionally, cite the canonical reference for the theory implemented in this repo
 ## Citing this work
 
 See this project's 'Zenodo' page for the preferred citation.
-You can find the Zenodo page [Here](https://handle.test.datacite.org/10.5072/zenodo.650395)
+You can find the Zenodo page [Here](https://handle.test.datacite.org/10.5072/zenodo.650395).
 The link does not seem to work right now... Maybe it's because it's linking to the sandbox?
 
 # Note
